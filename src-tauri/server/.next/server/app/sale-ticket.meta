@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/sale-ticket/layout,_N_T_/sale-ticket/page,_N_T_/sale-ticket"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/sale-ticket/__PAGE__",
+    "/sale-ticket",
+    "/_index",
+    "/_head"
+  ]
+}
